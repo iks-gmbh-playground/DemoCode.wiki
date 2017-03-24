@@ -1,5 +1,15 @@
 # Welcome to the DemoCode Wiki
+
 ***
+
+--------------------------------------------------
+| No | Sadly        | There is none              |
+--------------------------------------------------
+| Except this, which is a poor alternative       |
+--------------------------------------------------
+| There really      | should be one              |
+--------------------------------------------------
+
 This repository contains code to demonstrate solutions to certain coding challanges.
 
 
