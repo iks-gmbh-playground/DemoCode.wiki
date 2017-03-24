@@ -9,7 +9,7 @@ This repository contains IKS code to demonstrate solutions to certain coding cha
 Current content:
 
 
-"APPLICATION NAME			CHALLANGES TO ILLUSTRATE"
+<p>APPLICATION NAME			CHALLANGES TO ILLUSTRATE"</p>
 -----------------------------------------------------------------------------------------------------------------------
 HelloWorldService			SSD, REST, Saop, micro service architecture
 
