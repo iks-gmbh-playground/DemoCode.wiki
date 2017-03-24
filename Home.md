@@ -2,21 +2,14 @@
 
 ***
 
---------------------------------------------------
-| No | Sadly        | There is none              |
---------------------------------------------------
-| Except this, which is a poor alternative       |
---------------------------------------------------
-| There really      | should be one              |
---------------------------------------------------
 
-This repository contains code to demonstrate solutions to certain coding challanges.
+This repository contains IKS code to demonstrate solutions to certain coding challanges.
 
 
 Current content:
 
 
-APPLICATION NAME			CHALLANGES TO ILLUSTRATE
+|APPLICATION NAME			CHALLANGES TO ILLUSTRATE|
 -----------------------------------------------------------------------------------------------------------------------
 HelloWorldService			SSD, REST, Saop, micro service architecture
 
