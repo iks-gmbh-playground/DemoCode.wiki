@@ -1,8 +1,9 @@
-This service is more than a simple Hello World programm. It is made of 10 maven projects that demonstrate the Sustainable Service Design (SSD) and illustrates how REST/XML services and SOAP services can be wired within a micro service architecture.
-
+This service is more than a simple Hello World programm. It is made of 10 maven projects and 4 deployable services that demonstrate the Sustainable Service Design (SSD) and illustrates how REST/XML services and SOAP services can be wired within a micro service architecture. The basic idea looks like that:
+  
+  
 ![](https://github.com/iks-github/DemoCode/blob/master/HelloWorldWebService/images/sustainableServiceDesign.png)
-
-
+  
+  
 These are the maven projects and their purpose:
 
 **_HelloWorldServiceParent**
