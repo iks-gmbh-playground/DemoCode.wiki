@@ -13,8 +13,8 @@ Challanges: _Modularity, OSGi, micro service architecture (REST with XML/JAXB), 
 
 **3. [[LunchService]]**  
 Challanges: _JGiven, Testing, BDD-Tooling_ 
-
-
+  
+  
 All demo code is supposed to be imported into a workspace of your IDE. 
 The following prerequisites are recommended:
 - JAVA 1.8
