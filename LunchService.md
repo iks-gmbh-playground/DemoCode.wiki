@@ -1,0 +1,1 @@
+This application represents some few lines of business logic to provide a business domain to be tested by the BDD-Tool JGiven. Thus, the main demo code here it the test code that demonstrates the use of JGiven and writing maintainable and understandable test code. 
