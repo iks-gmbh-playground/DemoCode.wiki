@@ -2,6 +2,6 @@ Import the content of [hoo-micro-services](https://github.com/iks-github/DemoCod
 
 ![importMicroservices-o.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/microservice/importMicroservices-o.png)
 
-!Now you can execute the HOO-service by running the system test via JUnit:
+Now you can execute the HOO-service by running the system test via JUnit:
 
-[runSystemtestMicroservices.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/microservice/runSystemtestMicroservices.png)
+![runSystemtestMicroservices.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/microservice/runSystemtestMicroservices.png)
