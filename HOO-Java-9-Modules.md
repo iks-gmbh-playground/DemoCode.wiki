@@ -13,13 +13,14 @@ Import the content of [hoo-java9modules-tight-coupling](https://github.com/iks-g
 ![newGeneralProject3.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/newGeneralProject3.png)
 
 **Step 4:** Open the import wizard.
+
 ![importGeneralProject1.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/importGeneralProject1.png)
 
 **Step 5:** Select the sources to import.
 
 ![importGeneralProject2.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/importGeneralProject2.png)
 
-The imported source already contain the compiled source code in the bin directory. If you modify the source code you have to recompile it. Due to the missing IDE support a compile batch file exist that performs this job. You can execute it that way:
+The imported project already contain the compiled code in the bin directory. If you modify the source code you have to recompile it. Due to the missing IDE support a compile batch file exist that performs this job. You can execute it that way:
 
 ![compileJava9Modules.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/compileJava9Modules.png)
 
