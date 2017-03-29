@@ -2,15 +2,16 @@ Import the content of [hoo-osgi-loose-coupling](https://github.com/iks-github/De
 
 **Step 1:**
 
-[importPlugins.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/osgi/importPlugins.png)
+![importPlugins.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/osgi/importPlugins.png)
 
 **Step 2:** Please take care that you choose the options marked by the red color.
 
-[importPlugins2.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/osgi/importPlugins2.png)
+![importPlugins2.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/osgi/importPlugins2.png)
 
 **Step 3:** Please take care that you choose the options marked by the red color.
 
-[importPlugins3.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/osgi/importPlugins3.png)
+![importPlugins3.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/osgi/importPlugins3.png)
 
 Now you can execute the HOO-service by running the system test via JUnit:
 
+![runSystemtestOSGI.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/osgi/runSystemtestOSGI.png)
