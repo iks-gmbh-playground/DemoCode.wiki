@@ -20,4 +20,4 @@ The following prerequisites are recommended:
 - JDK 1.8
 - MAVEN 3.2
 - Eclipse 4.6
-- Tomcat 8.5 (required where war files are generated in order to deploy them)
+- Tomcat 8.5 (required to execute code when deployed as war files)
