@@ -11,3 +11,8 @@ Import the content of [hoo-classic-monolith-o](https://github.com/iks-github/Dem
 **Step 3:**
 
 ![importClassicMonolith-o.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/classicMonolith/importClassicMonolith-o.png)
+
+Now you can execute the HOO-service by running the system test via JUnit:
+
+![runSystemtestClassicMonolith.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/classicMonolith/runSystemtestClassicMonolith.png)
+
