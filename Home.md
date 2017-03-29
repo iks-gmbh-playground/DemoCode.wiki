@@ -15,9 +15,4 @@ Challanges: _Modularity, OSGi, micro service architecture (REST with XML/JAXB), 
 Challanges: _JGiven, Testing, BDD-Tooling_ 
   
   
-All demo code is supposed to be imported into a workspace of your IDE. 
-The following prerequisites are recommended:
-- JDK 1.8
-- MAVEN 3.2
-- Eclipse 4.6
-- Tomcat 8.5 (required to execute code when deployed as war files)
+All demo code is supposed to be imported into a workspace of your IDE. Doing so, please consider the [[recommended prerequisites]]. 
