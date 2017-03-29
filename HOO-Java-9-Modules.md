@@ -2,11 +2,9 @@ Import the content of [hoo-java9modules-tight-coupling](https://github.com/iks-g
 
 **Step 1:** Create an empty simple project.
 
-**Step 2:** Import the sources.
-
 ![importGeneralProject1.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/importGeneralProject1.png)
 
-**Step 3:**
+**Step 2:** Import the sources.
 
 ![importGeneralProject2.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/importGeneralProject2.png)
 
