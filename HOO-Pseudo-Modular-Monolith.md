@@ -4,4 +4,4 @@ Import the content of [hoo-pseudo-modular-monolith](https://github.com/iks-githu
 
 Now you can execute the HOO-service by running the system test via JUnit:
 
-Then ![PseudoModularMonolith.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/pseudoModMonolith/runSystemtestPseudoModularMonolith.png)
+![PseudoModularMonolith.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/pseudoModMonolith/runSystemtestPseudoModularMonolith.png)
