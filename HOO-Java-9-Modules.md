@@ -1,4 +1,4 @@
-Import the content of [hoo-java9modules-tight-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/democodeOrchestration/hoo-java9modules-tight-coupling) or [hoo-java9modules-loose-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/democodeOrchestration/hoo-java9modules-loose-coupling) as **simple projects** into a (preferrable empty) workspace of your IDE. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
+Import the content of [hoo-java9modules-tight-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/democodeOrchestration/hoo-java9modules-tight-coupling) or [hoo-java9modules-loose-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/democodeOrchestration/hoo-java9modules-loose-coupling) into a (preferrable empty) workspace of your IDE. Unfortunately, the integration of Java 9 in the IDEs, Maven and JUnit is not yet available. As a workaround import the java9modules code as **simple projects**. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
 
 **Step 1:** Open new project wizard.
 
@@ -12,14 +12,17 @@ Import the content of [hoo-java9modules-tight-coupling](https://github.com/iks-g
 
 ![newGeneralProject3.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/newGeneralProject3.png)
 
-**Step 4:** Import the sources.
-
+**Step 4:** Open the import wizard.
 ![importGeneralProject1.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/importGeneralProject1.png)
 
-**Step 5:** Import the sources.
+**Step 5:** Select the sources to import.
 
 ![importGeneralProject2.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/importGeneralProject2.png)
 
-Now you can execute the HOO-service by running the system test via JUnit:
+The imported source already contain the compiled source code in the bin directory. If you modify the source code you have to recompile it. Due to the missing IDE support a compile batch file exist that performs this job. You can execute it that way:
 
-![runSystemtestODDMMonolith.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/ODDM/runSystemtestODDMMonolith.png)
+![compileJava9Modules.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/compileJava9Modules.png)
+
+Now you can execute the HOO-Java9-modules that way:
+
+![executeJava9Modules.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/executeJava9Modules.png)
