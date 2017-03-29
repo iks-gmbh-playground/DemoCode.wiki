@@ -2,6 +2,6 @@ Import the content of [hoo-open-domain-dependency-management](https://github.com
 
 ![importODDM-Monolith-o.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/ODDM/importODDM-Monolith-o.png)
 
-!Now you can execute the HOO-service by running the system test via JUnit:
+Now you can execute the HOO-service by running the system test via JUnit:
 
-[runSystemtestODDMMonolith.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/ODDM/runSystemtestODDMMonolith.png)
+![runSystemtestODDMMonolith.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/ODDM/runSystemtestODDMMonolith.png)
