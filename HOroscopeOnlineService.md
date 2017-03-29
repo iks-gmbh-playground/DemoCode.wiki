@@ -1,0 +1,1 @@
+DemoCode contains various implemenentations of HOO service. All these implementations belong to the ebook "Applied Modularity" and demonstrate different frameworks, concepts and approaches to realize modular software.
