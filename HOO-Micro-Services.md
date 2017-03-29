@@ -5,6 +5,7 @@ Import the content of [hoo-micro-services](https://github.com/iks-github/DemoCod
 To run HOO as the micro services some preparation steps are necessary:
 
 **Step 1:** Start your Tomcat.
+
 **Step 2:** Assure that your Tomcat is running on port 8080 (HOO default port). If you want to adapt HOO to the port of your Tomcat, please use the Replace function of your IDE and replace all occurrences of 8080 (21 times) by your Tomcat's port number.
 
 **Step 3:** Build the HOO sources.
@@ -19,6 +20,6 @@ To run HOO as the micro services some preparation steps are necessary:
 
 ![deployMicroservices.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/microservice/deployMicroservices.png)
 
-**Step 5:** Execute the HOO-service by running the system test via JUnit:
+**Step 6:** Execute the HOO-service by running the system test via JUnit:
 
 ![runSystemtestMicroservices.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/microservice/runSystemtestMicroservices.png)
