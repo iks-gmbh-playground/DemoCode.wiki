@@ -8,7 +8,7 @@ Import the content of [hoo-osgi-loose-coupling](https://github.com/iks-github/De
 
 ![importPlugins2.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/osgi/importPlugins2.png)
 
-**Step 3:** Please take care that you choose the options marked by the red color.
+**Step 3:** 
 
 ![importPlugins3.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/osgi/importPlugins3.png)
 
