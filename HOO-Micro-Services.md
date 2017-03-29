@@ -10,7 +10,7 @@ To run HOO as the micro services some preparation steps are necessary:
 
 **Step 3:** Build the HOO sources.
 
-![importMicroservices-o.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/microservice/importMicroservices-o.png)
+![buildMircoservices-o.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/microservice/buildMircoservices-o.png)
 
 **Step 4:** Adapt the path to your Tomcat directory in the HOO batch files.
 
