@@ -17,7 +17,7 @@ Challanges: _JGiven, Testing, BDD-Tooling_
   
 All demo code is supposed to be imported into a workspace of your IDE. 
 The following prerequisites are recommended:
-- JAVA 1.8
+- JDK 1.8
 - MAVEN 3.2
 - Eclipse 4.6
-- Tomcat 8.5 (required where war files are generated to deploy them)
+- Tomcat 8.5 (required where war files are generated in order to deploy them)
