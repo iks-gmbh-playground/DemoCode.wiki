@@ -1,0 +1,14 @@
+Import the content of [hoo-java9modules-tight-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/democodeOrchestration/hoo-java9modules-tight-coupling) or [hoo-java9modules-loose-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/democodeOrchestration/hoo-java9modules-loose-coupling) as **simple projects** into a (preferrable empty) workspace of your IDE. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
+
+**Step 1:**
+
+![importGeneralProject1.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/importGeneralProject1.png)
+
+**Step 2:**
+
+![importGeneralProject2.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/importGeneralProject2.png)
+
+
+Now you can execute the HOO-service by running the system test via JUnit:
+
+![runSystemtestODDMMonolith.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/ODDM/runSystemtestODDMMonolith.png)
