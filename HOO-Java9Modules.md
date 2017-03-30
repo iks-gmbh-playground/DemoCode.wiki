@@ -1,29 +1,29 @@
-Import the content of [hoo-java9modules-tight-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/democodeOrchestration/hoo-java9modules-tight-coupling) or [hoo-java9modules-loose-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/democodeOrchestration/hoo-java9modules-loose-coupling) into a (preferrable empty) workspace of your IDE. Unfortunately, the integration of Java 9 in the IDEs, Maven and JUnit is not yet available. As a workaround import the java9modules code as **simple projects**. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
+Import the content of [hoo-java9modules-tight-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-java9modules-tight-coupling) or [hoo-java9modules-loose-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-java9modules-loose-coupling) into a (preferrable empty) workspace of your IDE. Unfortunately, the integration of Java 9 in the IDEs, Maven and JUnit is not yet available. As a workaround import the java9modules code as **simple projects**. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
 
 **Step 1:** Open new project wizard.
 
-![newGeneralProject1.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/newGeneralProject1.png)
+![newGeneralProject1.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/newGeneralProject1.png)
 
 **Step 2:** Create an empty simple project.
 
-![newGeneralProject2.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/newGeneralProject2.png)
+![newGeneralProject2.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/newGeneralProject2.png)
 
 **Step 3:** Enter a suitable name (e.g. hoo-java9modules-tight-coupling or hoo-java9modules-loose-coupling)
 
-![newGeneralProject3.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/newGeneralProject3.png)
+![newGeneralProject3.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/newGeneralProject3.png)
 
 **Step 4:** Open the import wizard.
 
-![importGeneralProject1.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/importGeneralProject1.png)
+![importGeneralProject1.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/importGeneralProject1.png)
 
 **Step 5:** Select the sources to import.
 
-![importGeneralProject2.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/importGeneralProject2.png)
+![importGeneralProject2.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/importGeneralProject2.png)
 
 The imported project already contain the compiled code in the bin directory. If you modify the source code you have to recompile it. Due to the missing IDE support a compile batch file exist that performs this job. You can execute it that way:
 
-![compileJava9Modules.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/compileJava9Modules.png)
+![compileJava9Modules.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/compileJava9Modules.png)
 
 Now you can execute the HOO-Java9-modules that way:
 
-![executeJava9Modules.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/java9modules/executeJava9Modules.png)
+![executeJava9Modules.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/executeJava9Modules.png)
