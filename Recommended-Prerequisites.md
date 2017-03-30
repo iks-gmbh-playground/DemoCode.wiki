@@ -11,4 +11,4 @@ Create a new empty workspace in your IDE and assure the following settings/prefe
 - maven installation and user setting
 - Java version and compiler level
 
-Is your IDE Eclipse please check [[Init New Eclipse Workspace]].
+In case that Eclipse is your IDE please you can use [[Init New Eclipse Workspace]].
