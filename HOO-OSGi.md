@@ -1,4 +1,4 @@
-Import the content of [hoo-osgi-loose-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-osgi-loose-coupling) or [hoo-osgi-tight-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-osgi-tight-coupling) as **Plug-in** projects into a (preferrable empty) workspace of your IDE. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
+Import the content of [hoo-osgi-loose-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-osgi-loose-coupling) or [hoo-osgi-tight-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-osgi-tight-coupling) as **Plug-in** projects into the HOO-workspace of your IDE. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
 
 **Step 1:**
 
