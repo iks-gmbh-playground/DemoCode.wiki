@@ -7,8 +7,8 @@ The following prerequisites are recommended in order to import and run the demo 
 
 Create a new empty workspace in your IDE and assure the following settings/preferences:
 
-- text file encoding
+- text file encoding (UTF-8)
 - maven installation and user setting
-- Java version and compiler level
+- Java version and compiler level (1.8)
 
 In case that Eclipse is your IDE please have a look at [[Init New Eclipse Workspace]].
