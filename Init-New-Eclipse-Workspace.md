@@ -2,7 +2,7 @@
 
 ![EclipsePreferencesForTextFileEncoding.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/workspaceSettings/EclipsePreferencesForTextFileEncoding.png)
 
-**Installed JRE Setting:** Ensure it is a JDK of Version 1.8
+**Installed JRE Setting:** Ensure it is a JDK (not a JRE!) of Version 1.8
 
 ![EclipsePreferencesForJRE.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/workspaceSettings/EclipsePreferencesForJRE.png)
 
