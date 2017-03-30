@@ -1,4 +1,4 @@
-The following prerequisites are recommended to import and run the demo code:
+The following prerequisites are recommended in order to import and run the demo code successfully:
 
 - JDK 1.8
 - MAVEN 3.2
@@ -11,4 +11,4 @@ Create a new empty workspace in your IDE and assure the following settings/prefe
 - maven installation and user setting
 - Java version and compiler level
 
-In case that Eclipse is your IDE please you can use [[Init New Eclipse Workspace]].
+In case that Eclipse is your IDE please look at [[Init New Eclipse Workspace]].
