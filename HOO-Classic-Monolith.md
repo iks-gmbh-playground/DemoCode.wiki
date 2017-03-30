@@ -1,4 +1,6 @@
-Import the content of [hoo-classic-monolith-o](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-classic-monolith-o) into a (preferrable empty) workspace of your IDE. Please consider the [[recommended prerequisites]]. For Eclipse this works that way:
+At first, you need a new empty workspace in your IDE. This workspace is called HOO-workspace. For that purpose please consider the [[recommended prerequisites]]. 
+
+Import the content of [hoo-classic-monolith-o](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-classic-monolith-o) into the HOO-workspace of your IDE. For Eclipse this works that way:
 
 **Step 1:**
 
