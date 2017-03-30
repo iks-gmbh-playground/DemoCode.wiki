@@ -1,4 +1,4 @@
-Import the content of [hoo-pseudo-modular-monolith](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-pseudo-modular-monolith) as maven projects into a (preferrable empty) workspace of your IDE. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
+Import the content of [hoo-pseudo-modular-monolith](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-pseudo-modular-monolith) as maven projects into the HOO-workspace of your IDE. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
 
 ![importPseudoModularMonolith-o.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/pseudoModMonolith/importPseudoModularMonolith-o.png)
 
