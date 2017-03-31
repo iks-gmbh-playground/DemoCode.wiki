@@ -1,4 +1,4 @@
-This application consists of some few lines implementing of [[LunchService Business Logic]] to provide a simple business domain to be tested by the BDD-Tool [JGiven](http://jgiven.org/). Thus, the important [LunchService code](https://github.com/iks-github/DemoCode/tree/master/LunchService) is the test code that demonstrates the use of JGiven and writing maintainable and understandable test code. 
+This application consists of some few lines implementing of [[LunchService Business Logic]] to provide a simple business domain to be tested by the BDD-Tool [JGiven](http://jgiven.org/). Thus, the important code here is the test code that demonstrates the use of JGiven and writing maintainable and understandable test code. 
 
 The business logic is tested by five test classes, four testing a positive scenario but with differing means, one testing a negative scenario:
 
@@ -12,5 +12,5 @@ The business logic is tested by five test classes, four testing a positive scena
 
 **PoorLunchIntegration_3_Test** Testing with an extended set of JGiven features, but a negative scenario.
 
-To import the code import [https://github.com/iks-github/DemoCode/tree/master/LunchService/democode](LunchService demo project) into a workspace of your IDE. Please consider the [[recommended prerequisites]].
+To import the code import [LunchService code](https://github.com/iks-github/DemoCode/tree/master/LunchService)  into a workspace of your IDE. Please consider the [[recommended prerequisites]].
 
