@@ -1,20 +1,20 @@
 Import the [Hello World sources](https://github.com/iks-github/DemoCode/tree/master/HelloWorldWebService) as maven projects in your IDE. At best, use a new empty workspace in your IDE. For that purpose please consider the [[recommended prerequisites]]. 
 
-First, start your Tomcat and define the path to your Tomcat location in the HelloWorldSources:
+**Step 1:** Start your Tomcat and define the path to your Tomcat location in the HelloWorldSources:
 
 HelloWorldServiceSetTomcatDir.png
 
 If your TomCat is not running on port 8080 you have to replace all 22 occurrences of '8080' in the HelloWorld-sources by the correct port number.
 
-Now build and deploy the sources:
+**Step 2:** Build and deploy the sources:
 
 ![HelloWorldServicebuildAndDeploy.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/HelloWorldServicebuildAndDeploy.png)
 
-Next, add all projects with test classes to the classpath of test project:
+**Step 3:** Add all projects with test classes to the classpath of test project:
 
 ![HelloWorldAddTestProjectsToClasspath.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/HelloWorldAddTestProjectsToClasspath.png)
 
-Finally, execute the system by running the unit, integration and system tests:
+**Step 4:** Execute the system by running the unit, integration and system tests:
 
 ![HelloWorldStartJUnitTests.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/HelloWorldStartJUnitTests.png)
 
