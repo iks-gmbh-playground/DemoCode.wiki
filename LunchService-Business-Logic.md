@@ -1,4 +1,4 @@
-The business domain is made up of the following domain objects:
+The business domain of the LunchService is made up of the following domain objects:
 
 ![https://github.com/iks-github/DemoCode/blob/master/_documentation/LunchServiceDomainModell.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/LunchServiceDocs/LunchServiceDomainModell.png)
 
