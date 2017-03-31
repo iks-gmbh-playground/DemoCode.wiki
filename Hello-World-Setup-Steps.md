@@ -1,0 +1,11 @@
+Import the [sources](https://github.com/iks-github/DemoCode/tree/master/HelloWorldWebService) as maven projects in your IDE. At best, use a new empty workspace in your IDE. For that purpose please consider the [[recommended prerequisites]]. 
+
+First, start your Tomcat and define the path to your Tomcat location in the HelloWorldSources:
+
+HelloWorldServiceSetTomcatDir.png
+
+If your TomCat is not running on port 8080 you have to replace all 22 occurrences of '8080' in the HelloWorld-sources by the correct port number.
+
+Now build and deploy the sources:
+
+![buildAndDeployHelloWorldService.png](C:\dev\sourcen\hoo\HelloWorldWebService\images\buildAndDeployHelloWorldService.png)
