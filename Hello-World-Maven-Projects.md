@@ -1,7 +1,5 @@
 These are the maven projects and their purpose:
 
-These are the maven projects and their purpose:
-
 **HelloWorldJavaClient**
 Implements a Java API to programmatically call both the HelloWorldRestService and the HelloWorldSoapService. It is used in the HelloWorldTestExec and the HelloWorldWebClient project.
 
