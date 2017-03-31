@@ -12,7 +12,7 @@ Now build and deploy the sources:
 
 Next, add all projects with test classes to the classpath of test project:
 
-![HelloWorldAddTestProjectsToClasspath.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/buildAndDeployHelloWorldService.png)
+![HelloWorldAddTestProjectsToClasspath.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/HelloWorldAddTestProjectsToClasspath.png)
 
 Finally, execute the system by running the unit, integration and system tests:
 
