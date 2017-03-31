@@ -1,6 +1,6 @@
 Import the [Hello World sources](https://github.com/iks-github/DemoCode/tree/master/HelloWorldWebService) as maven projects in your IDE. At best, use a new empty workspace in your IDE. For that purpose please consider the [[recommended prerequisites]]. 
 
-**Step 1:** Start your Tomcat and define the path to your Tomcat location in the HelloWorldSources:
+**Step 1:** Start your Tomcat and adapt the path to your Tomcat location in the HelloWorldSources:
 
 ![HelloWorldServiceSetTomcatDir.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/HelloWorldServiceSetTomcatDir.png)
 
