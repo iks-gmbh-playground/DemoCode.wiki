@@ -4,4 +4,4 @@ This service is more than a simple Hello World programm. It is made of 11 maven 
   
 ![HelloWorldServiceComponentDiagram.png](https://github.com/iks-github/DemoCode/blob/master/HelloWorldWebService/images/HelloWorldServiceComponentDiagram.png)
   
-Please have a look on the description of the [[Hello-World-Maven-Projects]].
+Please have a look on the description of the [[Hello-World-Maven-Projects]]. Import the [sources](https://github.com/iks-github/DemoCode/tree/master/HelloWorldWebService) as maven projects in your IDE. At best, use a new empty workspace in your IDE. For that purpose please consider the [[recommended prerequisites]]. 
