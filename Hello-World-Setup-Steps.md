@@ -2,7 +2,7 @@ Import the [Hello World sources](https://github.com/iks-github/DemoCode/tree/mas
 
 **Step 1:** Start your Tomcat and define the path to your Tomcat location in the HelloWorldSources:
 
-HelloWorldServiceSetTomcatDir.png
+![HelloWorldServiceSetTomcatDir.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/HelloWorldServiceSetTomcatDir.png)
 
 If your TomCat is not running on port 8080 you have to replace all 22 occurrences of '8080' in the HelloWorld-sources by the correct port number.
 
