@@ -5,5 +5,7 @@ This service is more than a simple Hello World programm. It is made of 11 maven 
 The inside of the HelloWorldRest- and HelloWorldSoap-Service looks like that:
 
 ![HelloWorldServiceComponentDiagram.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/HelloWorldServiceComponentDiagram.png)
+
+Note, that the 4 grey colored components are the same in both services. They are created once used twice with different transport layers. This is one of the basic ideas of the **SSD**.
   
 Please have a look on the description of the [[Hello-World-Maven-Projects]]. To import and execute the code please follow the [[Hello-World Setup Steps]].
