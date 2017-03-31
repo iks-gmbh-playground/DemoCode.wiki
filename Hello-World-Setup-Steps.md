@@ -8,7 +8,7 @@ If your TomCat is not running on port 8080 you have to replace all 22 occurrence
 
 Now build and deploy the sources:
 
-![buildAndDeployHelloWorldService.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/buildAndDeployHelloWorldService.png)
+![HelloWorldServicebuildAndDeploy.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/HelloWorldServicebuildAndDeploy.png)
 
 Next, add all projects with test classes to the classpath of test project:
 
