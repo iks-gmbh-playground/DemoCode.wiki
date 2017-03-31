@@ -8,4 +8,4 @@ If your TomCat is not running on port 8080 you have to replace all 22 occurrence
 
 Now build and deploy the sources:
 
-![buildAndDeployHelloWorldService.png](C:\dev\sourcen\hoo\HelloWorldWebService\images\buildAndDeployHelloWorldService.png)
+![buildAndDeployHelloWorldService.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/buildAndDeployHelloWorldService.png)
