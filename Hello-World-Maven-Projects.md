@@ -16,7 +16,7 @@ Implementation of the HelloWorldService based on the HelloWorldServiceApi.
 Used to compile, build and deploy all services.  
 
 **HelloWorldServiceRest**
-REST specific implementation of the HelloWorldService using API, ApiUtils, IMPL and the HelloWorldSmallTalkCommentProvider module.
+REST specific implementation of the HelloWorldService using HelloWorldServiceApi, HelloWorldServiceApiUtils, HelloWorldServiceImpl and the HelloWorldSmallTalkCommentProvider module.
 
 **HelloWorldServiceSoap**
 SOAP specific implementation of the HelloWorldService using HelloWorldServiceApi, HelloWorldServiceApiUtils, HelloWorldServiceImpl and the HelloWorldSmallTalkCommentProvider module.
