@@ -10,7 +10,7 @@ Defines the interface of the HelloWorldService in an abstract, technology indepe
 Utility implemention specific to the API and optionally available for convencience methods for standard functionality (such as validation).
 
 **HelloWorldServiceImpl**
-Implementation of the HelloWorldService based on the API. 
+Implementation of the HelloWorldService based on the HelloWorldServiceApi. 
 
 **HelloWorldServiceParent**
 Used to compile, build and deploy all services.  
