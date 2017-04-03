@@ -2,7 +2,7 @@ This service is more than a simple Hello World programm. It is made of 11 maven 
     
 ![HelloWorldServiceSystemDiagram.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/HelloWorldServiceSystemDiagram.png)
   
-The inside of the HelloWorldRest- and HelloWorldSoap-Service looks like that:
+The SmallTalkService is one of two providers of small talk comments. Another provider of a small talk comment is found in the inside of the HelloWorldRest- and HelloWorldSoap-Service:
 
 ![HelloWorldServiceComponentDiagram.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/HelloWorldServiceComponentDiagram.png)
 
