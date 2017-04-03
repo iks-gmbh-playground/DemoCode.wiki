@@ -7,7 +7,7 @@ Implements a Java API to programmatically call both the HelloWorldRestService an
 Defines the interface of the HelloWorldService in an abstract, technology independent way.  
 
 **HelloWorldServiceApiUtils**
-Utility implemention specific to the API and optionally available for convencience methods for standard functionality.
+Utility implemention specific to the API and optionally available for convencience methods for standard functionality (such as validation).
 
 **HelloWorldServiceImpl**
 Implementation of the HelloWorldService based on the API. 
