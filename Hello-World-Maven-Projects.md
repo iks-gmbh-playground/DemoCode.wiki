@@ -28,7 +28,7 @@ Provides one type of small talk comment. This component is released as jar-file 
 Implements JUnit system tests that depend on a running TomCat on which the HelloWorldSoapService, the HelloWorldRestService and the SmallTalkCommentSoapService is deployed. It also contains integration tests to test not the whole system, but only specific interaction of two services. It also contains a suite that collects the class-level-unit-test from the other modules.
 
 **HelloWorldWebClient**
-Implements a web client, to call the available services by a simple user interface.
+Implements a web client, to call the four available service methods of the HelloWorldService by a simple user interface.
 
 **SmallTalkCommentSoapService**
 Provides another type of small talk comment. This component is released as war-file and deployed independently on the TomCat. It is referenced at runtime time from the HelloWorldServiceImpl. 
