@@ -19,7 +19,7 @@ Used to compile, build and deploy all services.
 REST specific implementation of the HelloWorldService using API, ApiUtils, IMPL and the HelloWorldSmallTalkCommentProvider module.
 
 **HelloWorldServiceSoap**
-SOAP specific implementation of the HelloWorldService using API, ApiUtils, IMPL and the HelloWorldSmallTalkCommentProvider module.
+SOAP specific implementation of the HelloWorldService using HelloWorldServiceApi, HelloWorldServiceApiUtils, HelloWorldServiceImpl and the HelloWorldSmallTalkCommentProvider module.
 
 **HelloWorldSmallTalkCommentProvider**
 Provides one type of small talk comment. This component is released as jar-file which is referenced at compile time from the HelloWorldServiceImpl and deployed in the HelloWorldServiceSoap.war and the HelloWorldServiceRest.war.
