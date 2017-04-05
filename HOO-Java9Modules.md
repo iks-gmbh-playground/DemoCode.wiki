@@ -1,4 +1,4 @@
-This implementation is based on Java9. Therefore, you need a (JDK 9 Early Access Release)[https://jdk9.java.net/download].
+This implementation is based on Java9. Therefore, you need a [JDK 9 Early Access Release](https://jdk9.java.net/download). 
 
 Import the content of [hoo-java9modules-tight-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-java9modules-tight-coupling) or [hoo-java9modules-loose-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-java9modules-loose-coupling) into the HOO-workspace of your IDE. Unfortunately, the integration of Java 9 in the IDEs, Maven and JUnit is not yet available. As a workaround, import the java9modules code as **simple projects**. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
 
