@@ -1,4 +1,4 @@
-This implementation is based on Eclipse plugins. Therefore, you need the IDE [Eclipse for RCP/Plug-in Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neon3).
+This implementation is based on Eclipse plugins. Therefore, you need to run the IDE [Eclipse for RCP/Plug-in Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neon3).
 
 Import the content of [hoo-osgi-loose-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-osgi-loose-coupling) or [hoo-osgi-tight-coupling](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-osgi-tight-coupling) as **Plug-in** projects into the HOO-workspace of your IDE. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
 
