@@ -4,7 +4,7 @@ In quality assurance the **test pyramide** is a well-known concept. It contains 
 
 ---
 
-_What are the layers of the test pyramide look like?_
+_What do the layers of the test pyramide consist of?_
 
 The **base level** of the pyramide is made of classical unit tests. Each tests only a small bunch of lines of code but in some, they cover most code lines. These tests I like to call class-level because they typically test a part of a single class under test, the whole class or whole class plus a few other referenced classes. Most important for class-level tests is, that they must not reference classes of other projects. Their scope is to test only classes of the own maven project. Are other classes needed (except third party library classes), those dependencies have to be mocked. There must be no class references across project/module/service boundary.
 
