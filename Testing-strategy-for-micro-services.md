@@ -18,9 +18,29 @@ _How are those layers implemented in the HelloWorld micro services?_
 
 The **class level** tests are implemented in the src/test/java folder of the corresponding maven project and found automatically by JUnit due the naming convention of the Test-suffix in test class names. The HelloWorldTestExec project contains the suite _ClassLevelTestSuite_ that collects all those class level tests of all maven projects on the class path and allows to execute them.
 
-The **service level** tests (module or component integration tests) are implemented in the HelloWorldTestExec project with the test classes _SayHelloIntegrationTest_, _SmallTalkCommentIntegrationVariant1Test_ and _SmallTalkCommentIntegrationVariant2Test_. They can executed together by running the _ComponentLevelTestSuite_. The SmallTalkCommentIntegrationVariant1Test calls the HelloWorldServiceSoap by class reference. The HelloWorldServiceSoap calls the SmallTalkCommentSoapService via URI call which requires a running Tomcat. In contrast, this is not the case in the SmallTalkCommentIntegrationVariant2Test because the SmallTalkCommentSoapService is mocked by SmallTalkCommentSoapServiceWrapper that calls the SmallTalkCommentSoap by class reference.
+The **component level** tests (module or service integration tests) are implemented in the HelloWorldTestExec project with the test classes _SayHelloIntegrationTest_, _SmallTalkCommentIntegrationVariant1Test_ and _SmallTalkCommentIntegrationVariant2Test_. They can executed together by running the _ComponentLevelTestSuite_. The SmallTalkCommentIntegrationVariant1Test calls the HelloWorldServiceSoap by class reference. The HelloWorldServiceSoap calls the SmallTalkCommentSoapService via URI call which requires a running Tomcat. In contrast, this is not the case in the SmallTalkCommentIntegrationVariant2Test because the SmallTalkCommentSoapService is mocked by SmallTalkCommentSoapServiceWrapper that calls the SmallTalkCommentSoap by class reference.
 
 The **system level** tests are implemented in the class _SystemLevelTests_. They need, of course, a running Tomcat where the SmallTalkCommentSoapService and the HelloWorldServiceSoap is deployed and accessible. Here the full HelloWorld functionality is tested in full depth.
 
+---
 
+_Component level tests: class references or URI calls?_
 
+Both approaches have the following (dis-)advantages:
+
+**Use of class references for component level tests:**
+**+** No runtime environment (Tomcat, Application Server) needed for test execution 
+**+** Better performance, quicker test execution
+**-** Some problems won't occur because they are specific for the runtime environment
+**-** Can be troublesome to implement because URI calls have to be bypassed or mocked
+
+**Use of URI calls for component level tests:**
+**+** Very similar to system tests, more problems will be detected before running system tests
+**+** Easier to implement (no mocks / bypasses necessary)
+**-** Setting up runtime environment may by expensive
+**-** Automatic deployment of the build artefacts may by expensive
+**-** Automatic test execution may be more instable
+**-** Slower test execution
+
+**Advice:**
+If automatic system tests exist (e.g. after each nightly build) the advantage of detecting runtime environment problems in component level tests is only small. If the developers are able to implement component level tests based on class reference without too much additional effort, this variant should be appreciated.
