@@ -16,6 +16,6 @@ Import the content of [hoo-classic-monolith-o](https://github.com/iks-github/Dem
 
 Now you can execute the HOO-service by running the system test via JUnit:
 
-![runSystemtestClassicMonolith.png](https://github.com/iks-github/DemoCode/blob/master/HOroscopeOnlineService/images/classicMonolith/runSystemtestClassicMonolith.png)
+![runSystemtestClassicMonolith.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/classicMonolith/runSystemtestClassicMonolith.png)
 
 In case the sources do not compile correctly after import, please apply menu "Project - Clean". Alternatively, click right on the corresponding project and in the pull down menu apply "Maven - Update Project".
