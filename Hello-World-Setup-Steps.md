@@ -4,7 +4,7 @@ Import the [Hello World sources](https://github.com/iks-github/DemoCode/tree/mas
 
 ![HelloWorldServiceSetTomcatDir.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HelloWorldServiceDocs/HelloWorldServiceSetTomcatDir.png)
 
-If your TomCat is not running on port 8080 you have to replace all 20 occurrences of '8080' in the HelloWorld-sources by the correct port number. Luckily, the search-replace-function of your IDE makes this is to do.
+If your TomCat is not running on port 8080 you have to replace all 20 occurrences of '8080' in the HelloWorld-sources by the correct port number. Luckily, using the search-replace-function of your IDE this is very easy to do.
 
 **Step 2:** Build and deploy the sources:
 
