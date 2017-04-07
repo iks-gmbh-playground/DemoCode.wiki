@@ -13,5 +13,6 @@ The business logic is tested by five test classes, four testing a positive scena
 **PoorLunchIntegration_3_Test** Testing with an extended set of JGiven features, but a negative scenario.
 
 You can import the [LunchService code](https://github.com/iks-github/DemoCode/tree/master/LunchService) as maven project into a workspace of your IDE. Please consider the [[recommended prerequisites]]. Having imported the sources and run the unit tests, please study the generated reports. There is one report generated as console output and another one with the same information as json files in jgiven-report director:
+
 ![JGivenReports.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/LunchServiceDocs/JGivenReports.png)
 
