@@ -29,12 +29,14 @@ _Component level tests: class references or URI calls?_
 Both approaches have the following (dis-)advantages:
 
 **Use of class references for component level tests:**
+
 **+** No runtime environment (Tomcat, Application Server) needed for test execution 
 **+** Better performance, quicker test execution
 **-** Some problems won't occur because they are specific for the runtime environment
 **-** Can be troublesome to implement because URI calls have to be bypassed or mocked
 
 **Use of URI calls for component level tests:**
+
 **+** Very similar to system tests, more problems will be detected before running system tests
 **+** Easier to implement (no mocks / bypasses necessary)
 **-** Setting up runtime environment may by expensive
@@ -43,4 +45,5 @@ Both approaches have the following (dis-)advantages:
 **-** Slower test execution
 
 **Advice:**
+
 If automatic system tests exist (e.g. after each nightly build) the advantage of detecting runtime environment problems in component level tests is only small. If the developers are able to implement component level tests based on class reference without too much additional effort, this variant should be appreciated.
