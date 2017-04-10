@@ -10,7 +10,7 @@ Import the content of [hoo-java9modules-tight-coupling-o](https://github.com/iks
 
 ![newGeneralProject2.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/newGeneralProject2.png)
 
-**Step 3:** Enter name hoo-java9modules-tight-coupling-o or hoo-java9modules-loose-coupling-o.
+**Step 3:** Enter name **hoo-java9modules-tight-coupling-o** or **hoo-java9modules-loose-coupling-o**.
 
 ![newGeneralProject3.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/newGeneralProject3.png)
 
