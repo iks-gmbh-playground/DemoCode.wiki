@@ -12,7 +12,7 @@ To run HOO as the micro services some preparation steps are necessary:
 
 ![buildMircoservices.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/microservice/buildMircoservices.png)
 
-**Step 4:** Adapt the path to your Tomcat directory in the HOO batch files.
+**Step 4:** Adapt the path to your Tomcat directory in the four HOO batch files of the workspace.
 
 ![setTomcatLocation.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/microservice/setTomcatLocation.png)
 
