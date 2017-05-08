@@ -6,7 +6,7 @@ To run HOO as the micro services some preparation steps are necessary:
 
 **Step 1:** Start your Tomcat.
 
-**Step 2:** Assure that your Tomcat is running on port 8080 (HOO default port). If you want to adapt HOO to the port of your Tomcat, please use the Replace function of your IDE and replace all occurrences of 8080 (21 times) by your Tomcat's port number.
+**Step 2:** Assure that your Tomcat is running on port 8080 (HOO default port). If you want to adapt HOO to the port of your Tomcat, please use the Replace function of your IDE and replace all occurrences of 8080 by your Tomcat's port number.
 
 **Step 3:** Build the HOO sources.
 
