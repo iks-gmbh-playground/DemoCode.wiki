@@ -1,4 +1,4 @@
-Import the content of [hoo-micro-services-orchestration](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-micro-services) (or [hoo-micro-services-choreography](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/choreography/hoo-micro-services-c)) as maven projects into the HOO-workspace of your IDE. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
+Import the content of [hoo-micro-services](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-micro-services) (or [hoo-micro-services-c](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/choreography/hoo-micro-services-c)) as maven projects into the HOO-workspace of your IDE. For Eclipse this works that way (for more information see [[hoo-classic-monolith]]):
 
 ![importMicroservices-o.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/microservice/importMicroservices-o.png)
 
