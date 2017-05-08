@@ -22,6 +22,11 @@ Import the content of [hoo-java9modules-tight-coupling-o](https://github.com/iks
 
 ![importGeneralProject2.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/importGeneralProject2.png)
 
+**Step 6:** Apapt path to your Java9 installation
+![setJavaPath.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/setJavaPath.png)
+
+
+
 The imported project already contain the compiled code in the bin directory. If you modify the source code you have to recompile it. Due to the missing IDE support a compile batch file exist that performs this job. You can execute it that way:
 
 ![compileJava9Modules.png](https://github.com/iks-github/DemoCode/blob/master/_documentation/HOO_Docs/java9modules/compileJava9Modules.png)
