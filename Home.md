@@ -16,5 +16,8 @@ Challanges: _JGiven, Testing, BDD-Tooling_
 
 **4. [[HelloEquinoxBuddy]]**  
 Challange: Eclipse RCP/Equinox Buddy Class Loading
+
+**5. [[JavaServiceRegistry]]**  
+Challange: Registering and consuming JVM services 
   
 All demo code is supposed to be imported into a workspace of your IDE. Doing so, please consider the [[recommended prerequisites]]. 
