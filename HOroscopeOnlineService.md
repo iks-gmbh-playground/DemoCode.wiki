@@ -9,6 +9,11 @@ The HOO-implementations are grouped into orchestration implementations and chore
 - [[hoo-micro-services]]: system of services communicating via REST/Jersey/XML
 - [[hoo-java9modules]]: Java Platform Module System
 
-Choreography design cannot be realized by all modularity approaches. DemoCode contains two working implementations for micro services and for ODDM. In addition, a non-working OSGi implementation exists, that demonstrates the problem of dependency cyles.
+Choreography design cannot be realized by all modularity approaches. This repository contains four HOO-implementations: 
+- micro services architecture
+- ODDM
+- OSGi (rudimentary)
+- combination of ODDM with Java9 modules
+for micro services and for ODDM. In addition, a non-working OSGi implementation exists, that demonstrates the problem of dependency cyles.
 
 The difference of choreography and orchestration as well as the difference between the approaches are explained in detail in the ebook mentioned above. To have one of the implementations runnable in your IDE follow the instructions of the links above.
