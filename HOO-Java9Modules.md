@@ -1,3 +1,3 @@
-This implementation is based on Java9. Therefore, you need a JDK 9 (see http://jdk.java.net/9/) and at least Eclipse Oxygen2 (or higher, see https://www.eclipse.org/downloads).
+This implementation is based on Java9. Therefore, you need a JDK 9 (see http://jdk.java.net/9/) and Eclipse Oxygen3 (or higher, see https://www.eclipse.org/downloads).
 
 Import the content of [hoo-java9modules-tight-coupling-o](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-java9modules-tight-coupling-o) **or** [hoo-java9modules-loose-coupling-o](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/orchestration/hoo-java9modules-loose-coupling-o) **or** [hoo-java9modules-ODDM-c](https://github.com/iks-github/DemoCode/tree/master/HOroscopeOnlineService/choreography/hoo-java9modules-ODDM-c) into the HOO-workspace of your IDE.
