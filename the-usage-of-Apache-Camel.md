@@ -1,1 +1,2 @@
-![](https://raw.github.com/iks-github/DemoCode/OHOCamelWebService/docu/images/CamelIntro.PNG)
+![](https://raw.githubusercontent.com/iks-github/DemoCode/master/OHOCamelWebService/docu/images/CamelIntro.PNG)
+
