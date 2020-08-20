@@ -15,4 +15,4 @@ In Camel you construct processing pipelines made of Camel Routes and Camel Proce
 ## What is Camel here used for?
 The *OhoCamelWebService* uses Camel to dynamically build a GroovyScript as part of a Camel Route, to execute it in order to get the horoscope.
 
-[](https://raw.githubusercontent.com/iks-github/DemoCode/master/OHOCamelWebService/docu/images/CamelOhoRouting.PNG)
+![](https://raw.githubusercontent.com/iks-github/DemoCode/master/OHOCamelWebService/docu/images/CamelOhoRouting.PNG)
