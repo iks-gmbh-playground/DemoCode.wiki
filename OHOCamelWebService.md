@@ -1,4 +1,4 @@
-The *OHOCamelWebService* generates a litte funny horoscope for tomorrow. Its mainly based only on gender and birthday. 
+The *OHOCamelWebService* generates a funny litte horoscope for tomorrow. Its mainly based only on gender and birthday. 
 
 This demo application demonstrates
 1. [[the usage of Apache Camel]] (dynamically constructing a processing pipeline based on *Camel Routes* and *Camel Processors*)
