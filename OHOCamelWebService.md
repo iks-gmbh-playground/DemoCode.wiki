@@ -6,4 +6,4 @@ This demo application demonstrates
 
 The *OHOCamelWebService* consists of the following two components:
 
-![](https://raw.githubusercontent.com/iks-github/DemoCode/master/OHOCamelWebService/docu/images/ComponentDiagram.PNG)
+![](https://raw.githubusercontent.com/iks-github/DemoCode/master/OHOCamelWebService/docu/images/ComponentDiagram.png)
