@@ -7,3 +7,5 @@ This demo application demonstrates
 The *OHOCamelWebService* consists of the following two components:
 
 ![](https://raw.githubusercontent.com/iks-github/DemoCode/master/OHOCamelWebService/docu/images/ComponentDiagram.png)
+
+Running *OHOCamelWebService* depends on the file managing system [Fileman](https://github.com/iks-github/Fileman/wiki). Technically speaking, *OHOCamelWebService* and *Fileman* are designed and built in the same way. This is why you can use [installation instructions](https://github.com/iks-github/Fileman/wiki/How-to-set-it-up-%28Developer-Guide%29) of *Fileman* to setup the *OHOCamelWebService*.
